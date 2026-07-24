@@ -1,0 +1,64 @@
+{
+    "name": "Tanvir Ahmed",
+    "title": "Software Engineering Student",
+
+    "description": "I am passionate about Web Development, ASP.NET Core, JSON Data, C# Programming and UI Design.",
+
+    "skills":[
+
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "ASP.NET",
+        "C#",
+        "SQL Server",
+        "GitHub"
+
+    ],
+
+    "projects":[
+
+        {
+            "name":"Portfolio Website",
+            "technology":"HTML CSS JavaScript"
+        },
+
+        {
+            "name":"Student Management System",
+            "technology":"ASP.NET"
+        },
+
+        {
+            "name":"Library Management",
+            "technology":"SQL Server"
+        }
+
+    ],
+
+    "achievement":[
+
+        "Portfolio Assignment Completed",
+
+        "Learning ASP.NET Core",
+
+        "JSON Data Integration",
+
+        "Responsive Web Design"
+
+    ],
+
+    "dotnet":[
+
+        "ASP.NET MVC",
+
+        "ASP.NET Core",
+
+        "Entity Framework",
+
+        "C#",
+
+        "SQL Server"
+
+    ]
+}
